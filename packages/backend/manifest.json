@@ -1,0 +1,42 @@
+{
+  "name": "pumble-url-shortener",
+  "displayName": "URL Shortener",
+  "description": "Shorten long URLs directly in Pumble. Use /shorten to create short links and track clicks.",
+  "botTitle": "URL Shortener Bot",
+  "bot": true,
+  "scopes": {
+    "botScopes": [
+      "messages:read",
+      "messages:write"
+    ],
+    "userScopes": [
+      "messages:read",
+      "messages:write"
+    ]
+  },
+  "slashCommands": [
+    {
+      "command": "/shorten",
+      "description": "Shorten a URL. Usage: /shorten <url> [custom-code]"
+    },
+    {
+      "command": "/myurls",
+      "description": "List your shortened URLs"
+    },
+    {
+      "command": "/urlstats",
+      "description": "Get statistics for a shortened URL"
+    },
+    {
+      "command": "/deleteurl",
+      "description": "Delete a shortened URL"
+    },
+    {
+      "command": "/urlhelp",
+      "description": "Show URL Shortener help"
+    }
+  ],
+  "events": [
+    "NEW_MESSAGE"
+  ]
+}
